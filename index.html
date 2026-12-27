@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Элим — Кухни и корпусная мебель на заказ в Хасавюрте | С 2004 года</title>
+    <meta name="description" content="Изготовление кухонь, шкафов-купе и корпусной мебели на заказ в Хасавюрте с 2004 года. Бесплатный замер, 3D-проект, рассрочка. Новолакское шоссе, 1.">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --bg-main: #121212;
+            --bg-card: #1b1b1b;
+            --bg-card-hover: #242424;
+            --accent: #d4a359;
+            --accent-hover: #e2b46b;
+            --text-main: #f5f5f5;
+            --text-muted: #a3a3a3;
+            --border: #2c2c2c;
+            --whatsapp: #25d366;
+            --whatsapp-hover: #1ebe5d;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(18, 18, 18, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            padding: 14px 0;
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-title {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--accent);
+            text-transform: uppercase;
+        }
+
+        .logo-sub {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+        }
+
+        .nav-links a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .header-contacts {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .phone-link {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 22px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 14px;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-accent {
+            background: var(--accent);
+            color: #121212;
+        }
+
+        .btn-accent:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-wa {
+            background: var(--whatsapp);
+            color: #0b1a10;
+        }
+
+        .btn-wa:hover {
+            background: var(--whatsapp-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--border);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+        /* Hero Section */
+        .hero {
+            padding: 64px 0 56px;
+            background: radial-gradient(circle at top right, rgba(212, 163, 89, 0.14), transparent 55%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+
+        .badge {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 50px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            line-height: 1.2;
+            font-weight: 800;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            font-size: 16px;
+            margin-bottom: 28px;
+            max-width: 560px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 32px;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+        }
+
+        .stat-item strong {
+            display: block;
+            font-size: 22px;
+            color: var(--accent);
+            font-weight: 800;
+        }
+
+        .stat-item span {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .hero-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px;
+        }
+
+        .hero-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .hero-card ul {
+            list-style: none;
+            margin-bottom: 22px;
+        }
+
+        .hero-card li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 10px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .hero-card li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: 800;
+        }
+
+        /* Sections */
+        section {
+            padding: 56px 0;
+        }
+
+        .section-title {
+            font-size: 30px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .section-sub {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin-bottom: 34px;
+        }
+
+        /* Catalog Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px;
+            transition: border-color 0.2s, transform 0.2s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .card-tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 14px;
+            border-top: 1px solid var(--border);
+            gap: 12px;
+        }
+
+        .price-tag {
+            font-weight: 800;
+            font-size: 16px;
+            color: var(--text-main);
+        }
+
+        /* Calculator */
+        .calc-box {
+            background: var(--bg-card);
+            border: 1px solid var(--accent);
+            border-radius: 20px;
+            padding: 32px;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text-main);
+        }
+
+        .option-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .pill-btn {
+            background: var(--bg-main);
+            border: 1px solid var(--border);
+            color: var(--text-muted);
+            padding: 9px 14px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .pill-btn.active {
+            border-color: var(--accent);
+            background: rgba(212, 163, 89, 0.15);
+            color: var(--accent);
+        }
+
+        input[type="range"] {
+            width: 100%;
+            accent-color: var(--accent);
+            cursor: pointer;
+        }
+
+        .range-val {
+            display: inline-block;
+            color: var(--accent);
+            font-weight: 800;
+            margin-left: 6px;
+        }
+
+        .calc-result {
+            background: var(--bg-main);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .calc-result small {
+            color: var(--text-muted);
+            font-size: 13px;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .calc-total {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        .calc-note {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        /* Steps & Contacts */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+
+        .step-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+        }
+
+        .step-num {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            background: rgba(212, 163, 89, 0.15);
+            color: var(--accent);
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+        }
+
+        .step-card h4 {
+            font-size: 16px;
+            margin-bottom: 6px;
+        }
+
+        .step-card p {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 36px 0;
+            margin-top: 24px;
+            background: #0d0d0d;
+        }
+
+        .footer-grid {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 24px;
+            align-items: center;
+        }
+
+        @media (max-width: 860px) {
+            .nav-links, .phone-link { display: none; }
+            .hero-grid, .calc-box { grid-template-columns: 1fr; }
+            .cards-grid { grid-template-columns: 1fr; }
+            .steps-grid { grid-template-columns: repeat(2, 1fr); }
+            .hero h1 { font-size: 30px; }
+        }
+
+        @media (max-width: 480px) {
+            .steps-grid { grid-template-columns: 1fr; }
+            .hero-stats { grid-template-columns: 1fr; gap: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-title">ЭЛИМ</span>
+                <span class="logo-sub">Мебельная студия • С 2004 года</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#catalog">Направления</a>
+                <a href="#calculator">Калькулятор</a>
+                <a href="#steps">Как работаем</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="header-contacts">
+                <a href="tel:+79289749000" class="phone-link">+7 (928) 974-90-00</a>
+                <a href="https://wa.me." target="_blank" class="btn btn-wa">WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="badge-row">
+                    <span class="badge">★ 5.0 на Яндекс Картах</span>
+                    <span class="badge">Собственное производство в Хасавюрте</span>
+                </div>
+                <h1>Кухни и корпусная мебель <span>на заказ</span> по вашим размерам</h1>
+                <p>Проектируем и изготавливаем долговечную мебель для дома и бизнеса с 2004 года. Точный замер, 3D-визуализация до запуска в цех, качественная фурнитура и аккуратный монтаж.</p>
+                <div class="hero-actions">
+                    <a href="#calculator" class="btn btn-accent">Рассчитать стоимость</a>
+                    <a href="https://wa.me." target="_blank" class="btn btn-outline">Написать в WhatsApp</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>20+ лет</strong>
+                        <span>опыта работы в Дагестане</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>Бесплатно</strong>
+                        <span>выезд на замер и 3D-проект</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>Под ключ</strong>
+                        <span>доставка, подъём и сборка</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <h3>Бесплатный выезд замерщика с образцами</h3>
+                <ul>
+                    <li>Привезём каталоги фасадов, столешниц и фурнитуры на дом</li>
+                    <li>Учтём все коммуникации, газовые трубы, розетки и неровности стен</li>
+                    <li>Составим точную смету без скрытых доплат после замера</li>
+                    <li>Заключим официальный договор с фиксированными сроками</li>
+                </ul>
+                <a href="https://wa.me." target="_blank" class="btn btn-accent" style="width: 100%;">Вызвать замерщика</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalog">
+        <div class="container">
+            <h2 class="section-title">Что мы изготавливаем</h2>
+            <p class="section-sub">Любая конфигурация и размеры: от компактных квартир до больших частных домов</p>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div>
+                        <span class="card-tag">Хит заказов</span>
+                        <h3>Кухонные гарнитуры</h3>
+                        <p>Прямые, угловые и П-образные кухни до потолка. Влагостойкие столешницы, фасады МДФ, эмаль, пластик или шпон, доводчики Blum и Hettich.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price-tag">от 28 000 ₽ / п.м.</span>
+                        <a href="https://wa.me." target="_blank" class="btn btn-outline">Узнать цену</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <span class="card-tag">Максимум пространства</span>
+                        <h3>Шкафы-купе и распашные шкафы</h3>
+                        <p>Встроенные и корпусные шкафы в прихожую, спальню или детскую. Зеркальные, матовые и фрезерованные фасады, продуманное внутреннее наполнение.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price-tag">от 22 000 ₽ / п.м.</span>
+                        <a href="https://wa.me." target="_blank" class="btn btn-outline">Узнать цену</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <span class="card-tag">Индивидуальный проект</span>
+                        <h3>Гардеробные комнаты</h3>
+                        <p>Грамотная организация хранения под любую нишу или отдельную комнату: выдвижные корзины, брючницы, подсветка полок и антресоли.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price-tag">от 35 000 ₽</span>
+                        <a href="https://wa.me." target="_blank" class="btn btn-outline">Узнать цену</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <span class="card-tag">Для дома и офиса</span>
+                        <h3>Спальни, ТВ-зоны и прихожие</h3>
+                        <p>Кровати с мягким изголовьем, тумбы, комоды, подвесные консоли под телевизор, обувницы и мебель для коммерческих помещений.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price-tag">по проекту</span>
+                        <a href="https://wa.me." target="_blank" class="btn btn-outline">Узнать цену</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator">
+        <div class="container">
+            <h2 class="section-title">Онлайн-калькулятор стоимости</h2>
+            <p class="section-sub">Выберите параметры, чтобы узнать примерный бюджет и отправить расчёт мастеру в WhatsApp</p>
+
+            <div class="calc-box">
+                <div>
+                    <div class="form-group">
+                        <label>1. Что планируете заказать?</label>
+                        <div class="option-pills" id="typeGroup">
+                            <button type="button" class="pill-btn active" data-price="30000" data-name="Кухонный гарнитур">Кухня</button>
+                            <button type="button" class="pill-btn" data-price="24000" data-name="Шкаф-купе / распашной">Шкаф</button>
+                            <button type="button" class="pill-btn" data-price="20000" data-name="Гардеробная система">Гардеробная</button>
+                            <button type="button" class="pill-btn" data-price="18000" data-name="Прихожая / ТВ-зона">Прихожая / ТВ</button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>2. Длина изделия: <span class="range-val" id="lengthVal">3.5 м</span></label>
+                        <input type="range" id="lengthRange" min="1.5" max="8.0" step="0.5" value="3.5">
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>3. Класс материалов и фурнитуры</label>
+                        <div class="option-pills" id="matGroup">
+                            <button type="button" class="pill-btn active" data-mult="1.0" data-name="Стандарт (ЛДСП / МДФ плёнка)">Стандарт</button>
+                            <button type="button" class="pill-btn" data-mult="1.25" data-name="Комфорт (МДФ пластик / доводчики)">Комфорт (+25%)</button>
+                            <button type="button" class="pill-btn" data-mult="1.55" data-name="Премиум (Эмаль / шпон / Blum)">Премиум (+55%)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calc-result">
+                    <small>Ориентировочная стоимость:</small>
+                    <div class="calc-total" id="totalPrice">105 000 ₽</div>
+                    <p class="calc-note">Точная цена фиксируется после бесплатного замера и согласования 3D-проекта</p>
+                    <button type="button" id="sendCalcBtn" class="btn btn-wa" style="width: 100%; font-size: 15px;">Отправить расчёт в WhatsApp</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="steps">
+        <div class="container">
+            <h2 class="section-title">Как мы работаем</h2>
+            <p class="section-sub">Прозрачный процесс от первого звонка до установки мебели у вас дома</p>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">01</div>
+                    <h4>Замер и консультация</h4>
+                    <p>Мастер приезжает в удобное время в Хасавюрте и районе, делает замеры и привозит образцы.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">02</div>
+                    <h4>3D-проект и смета</h4>
+                    <p>Отрисовываем будущую мебель в 3D, согласовываем каждый ящик, цвет и точную стоимость.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">03</div>
+                    <h4>Изготовление в цеху</h4>
+                    <p>Производим детали на современном оборудовании с точной кромкой и контролем качества.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">04</div>
+                    <h4>Доставка и монтаж</h4>
+                    <p>Аккуратно привозим, поднимаем на этаж, собираем и регулируем всю фурнитуру под ключ.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacts">
+        <div class="container footer-grid">
+            <div>
+                <div class="logo-title" style="margin-bottom: 6px;">ЭЛИМ</div>
+                <p style="color: var(--text-muted); font-size: 14px;">г. Хасавюрт, Новолакское шоссе, 1</p>
+                <p style="color: var(--text-muted); font-size: 13px; margin-top: 4px;">Ежедневно с 09:00 до 19:00</p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                <a href="tel:+79289749000" class="btn btn-outline">+7 (928) 974-90-00</a>
+                <a href="https://wa.me." target="_blank" class="btn btn-wa">Написать в WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const typeButtons = document.querySelectorAll('#typeGroup .pill-btn');
+        const matButtons = document.querySelectorAll('#matGroup .pill-btn');
+        const lengthRange = document.getElementById('lengthRange');
+        const lengthVal = document.getElementById('lengthVal');
+        const totalPriceEl = document.getElementById('totalPrice');
+        const sendCalcBtn = document.getElementById('sendCalcBtn');
+
+        let basePrice = 30000;
+        let selectedType = 'Кухонный гарнитур';
+        let multiplier = 1.0;
+        let selectedMat = 'Стандарт (ЛДСП / МДФ плёнка)';
+
+        function updateCalc() {
+            const len = parseFloat(lengthRange.value);
+            lengthVal.textContent = len.toFixed(1) + ' м';
+            const total = Math.round((basePrice * len * multiplier) / 500) * 500;
+            totalPriceEl.textContent = total.toLocaleString('ru-RU') + ' ₽';
+            return { len, total };
+        }
+
+        typeButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                typeButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                basePrice = parseFloat(btn.dataset.price);
+                selectedType = btn.dataset.name;
+                updateCalc();
+            });
+        });
+
+        matButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                matButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                multiplier = parseFloat(btn.dataset.mult);
+                selectedMat = btn.dataset.name;
+                updateCalc();
+            });
+        });
+
+        lengthRange.addEventListener('input', updateCalc);
+
+        sendCalcBtn.addEventListener('click', () => {
+            const { len, total } = updateCalc();
+            const text = `Здравствуйте! Сделал расчёт на сайте Элим:\n• Изделие: ${selectedType}\n• Длина: ${len.toFixed(1)} м\n• Материал: ${selectedMat}\n• Расчётная сумма: ${total.toLocaleString('ru-RU')} ₽\nХочу уточнить детали и записаться на замер.`;
+            const url = `https://wa.me{encodeURIComponent(text)}`;
+            window.open(url, '_blank');
+        });
+
+        updateCalc();
+    </script>
+</body>
+</html>
